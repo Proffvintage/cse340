@@ -1,0 +1,9 @@
+W06 60-SECOND STATUS UPDATE DRAFT
+Student: Markson
+Course source: https://byui-cse.github.io/cse340-ww-course-v2/week06/ponder.html
+
+AI-assisted draft based on the implemented feature and test results. Review it against your own experience before submitting.
+
+The positive result this week is that a signed-in user can volunteer directly from a service project and see the signup on their dashboard. The part that took the most care was making duplicate submissions safe while keeping each person's signups separate. The database allows one row per user and project pair, and the server takes the user ID from the login session rather than the form. The tests cover two users volunteering for the same project and removing only their own signups.
+
+Next week I would plan the database upgrade and its verification before deployment. One concern is making sure a site that already has Week 05 accounts receives the new table without resetting its data. I would apply the migration first, then check the live flow before submitting.
